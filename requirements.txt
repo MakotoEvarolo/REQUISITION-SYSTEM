@@ -1,0 +1,9 @@
+# Inventory Management System Requirements
+# 
+# Required packages:
+pillow
+openpyxl
+reportlab
+tkcalendar
+
+# Python 3.6+ recommended.

@@ -1,0 +1,2 @@
+This file is a placeholder and not used; actual Excel export logic is in gui.py.
+
